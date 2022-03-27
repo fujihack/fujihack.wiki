@@ -1,0 +1,1 @@
+Information on the Fujifilm SOC and UART interfaces
